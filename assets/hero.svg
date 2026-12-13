@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Sachin Saji: open source contributor, Python developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07131a"/>
+      <stop offset="1" stop-color="#0b2230"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#2dd4bf" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fbbf24"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <radialGradient id="sun" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fbbf24" stop-opacity=".9"/>
+      <stop offset=".6" stop-color="#f59e0b" stop-opacity=".25"/>
+      <stop offset="1" stop-color="#f59e0b" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="card"><rect width="1200" height="320" rx="22"/></clipPath>
+    <style>
+      .t{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+      .name{font-size:58px;font-weight:700;fill:#f1f5f9;letter-spacing:-1px}
+      .role{font-size:22px;fill:#99f6e4}
+      .tag{font-size:15px;fill:#cbd5e1}
+      .mono{font-family:Consolas,'Courier New',monospace;font-size:15px;fill:#64748b}
+      .w1{animation:drift 9s ease-in-out infinite}
+      .w2{animation:drift 12s ease-in-out infinite reverse}
+      .w3{animation:drift 15s ease-in-out infinite}
+      .sun{animation:pulse 6s ease-in-out infinite;transform-origin:1000px 120px}
+      .palm{animation:sway 5s ease-in-out infinite;transform-origin:1050px 300px}
+      .cur{animation:blink 1s steps(2) infinite}
+      .in{animation:rise .9s ease-out both}
+      .d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+      @keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(-60px)}}
+      @keyframes pulse{0%,100%{transform:scale(1);opacity:.85}50%{transform:scale(1.08);opacity:1}}
+      @keyframes sway{0%,100%{transform:rotate(-1.5deg)}50%{transform:rotate(1.5deg)}}
+      @keyframes blink{0%{opacity:1}100%{opacity:0}}
+      @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+      @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    </style>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <!-- sun over the backwaters -->
+    <circle class="sun" cx="1000" cy="120" r="110" fill="url(#sun)"/>
+    <circle cx="1000" cy="120" r="34" fill="#fbbf24" opacity=".9"/>
+    <!-- backwater ripples -->
+    <g fill="none" stroke-linecap="round">
+      <path class="w1" d="M-100 236 C 50 226, 150 246, 300 236 S 550 226, 700 236 S 950 246, 1100 236 S 1300 226, 1400 236" stroke="url(#water)" stroke-width="2"/>
+      <path class="w2" d="M-100 258 C 60 250, 160 266, 320 258 S 580 250, 740 258 S 980 266, 1140 258 S 1320 250, 1400 258" stroke="url(#water)" stroke-width="2"/>
+      <path class="w3" d="M-100 280 C 40 274, 170 288, 300 280 S 560 272, 720 280 S 960 288, 1120 280 S 1330 272, 1400 280" stroke="url(#water)" stroke-width="1.5"/>
+    </g>
+    <!-- coconut palm silhouette -->
+    <g class="palm" fill="#04252c">
+      <path d="M1046 320 C 1050 260, 1058 210, 1078 168 L 1086 171 C 1068 212, 1062 262, 1060 320 Z"/>
+      <path d="M1082 168 C 1040 150, 1000 160, 970 186 C 1010 168, 1046 166, 1080 174 Z"/>
+      <path d="M1082 168 C 1120 140, 1160 142, 1190 160 C 1150 152, 1118 158, 1084 176 Z"/>
+      <path d="M1082 168 C 1070 128, 1046 110, 1012 108 C 1046 122, 1066 140, 1078 172 Z"/>
+      <path d="M1082 168 C 1108 132, 1140 118, 1170 120 C 1138 130, 1110 146, 1086 174 Z"/>
+      <path d="M1082 168 C 1086 208, 1110 232, 1136 240 C 1112 224, 1096 202, 1086 170 Z"/>
+    </g>
+    <!-- text -->
+    <text class="t mono in" x="64" y="70">~/sachin $ whoami<tspan class="cur" fill="#2dd4bf"> ▌</tspan></text>
+    <text class="t name in d1" x="62" y="138">Sachin Saji</text>
+    <rect class="in d1" x="64" y="154" width="120" height="4" rx="2" fill="url(#gold)"/>
+    <text class="t role in d2" x="64" y="196">Open-source contributor · Python developer</text>
+    <text class="t tag in d3" x="64" y="226">GSoC 2027 aspirant  ·  vacanza/holidays contributor  ·  Malayalam native</text>
+  </g>
+</svg>

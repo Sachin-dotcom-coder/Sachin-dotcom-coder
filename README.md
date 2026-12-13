@@ -3,7 +3,7 @@
 <img src="./assets/hero.svg" alt="Sachin Saji: open-source contributor and Python developer" width="100%"/>
 
 <a href="https://github.com/Sachin-dotcom-coder">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Contributing+to+vacanza%2Fholidays+%F0%9F%8C%B4;Bringing+Malayalam+to+world+holiday+data;Building+with+Python%2C+TypeScript+%26+Dart;On+the+road+to+GSoC+2027+%F0%9F%9A%80" alt="Typing intro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=2DD4BF&center=true&vCenter=true&width=720&lines=Contributing+to+vacanza%2Fholidays+%F0%9F%8C%B4;Bringing+Malayalam+to+world+holiday+data;Building+with+Python%2C+TypeScript+%26+Dart;Open+source+contributor+%F0%9F%9A%80" alt="Typing intro"/>
 </a>
 
 <br/>
@@ -21,6 +21,7 @@
 - 🐍 I build things with **Python**, **TypeScript**, **JavaScript** and **Dart**
 - 🌍 I contribute to [**vacanza/holidays**](https://github.com/vacanza/holidays), the open-source Python library behind holiday data for 250+ countries and financial markets
 - 🗣️ Native **Malayalam** speaker, bringing Malayalam translations to holiday data used around the world
+- 🚀 Growing as an **open-source contributor**, one reviewed pull request at a time
 - 🌱 Currently learning: how large open-source codebases are designed, reviewed and maintained
 
 ---
@@ -82,6 +83,22 @@
 <img src="https://skillicons.dev/icons?i=py,ts,js,dart,html,css&theme=dark" alt="Languages"/>
 <br/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,linux&theme=dark" alt="Tools"/>
+
+</div>
+
+---
+
+## 🧩 LeetCode
+
+<div align="center">
+
+<a href="https://leetcode.com/u/Sachin-explorer/">
+  <img src="https://leetcard.jacoblin.cool/Sachin-explorer?theme=dark&font=Fira%20Code&ext=heatmap&border=0&radius=14" alt="LeetCode stats for Sachin-explorer" width="85%"/>
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/Sachin-explorer/"><img src="https://img.shields.io/badge/LeetCode-Sachin--explorer-FFA116?style=for-the-badge&logo=leetcode&logoColor=white&labelColor=0b2230" alt="LeetCode profile"/></a>
 
 </div>
 

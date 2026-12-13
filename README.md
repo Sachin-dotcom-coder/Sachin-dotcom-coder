@@ -21,7 +21,6 @@
 - 🐍 I build things with **Python**, **TypeScript**, **JavaScript** and **Dart**
 - 🌍 I contribute to [**vacanza/holidays**](https://github.com/vacanza/holidays), the open-source Python library behind holiday data for 250+ countries and financial markets
 - 🗣️ Native **Malayalam** speaker, bringing Malayalam translations to holiday data used around the world
-- 🎯 Preparing for **Google Summer of Code 2027**
 - 🌱 Currently learning: how large open-source codebases are designed, reviewed and maintained
 
 ---
